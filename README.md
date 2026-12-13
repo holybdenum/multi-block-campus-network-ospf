@@ -3,7 +3,7 @@
 An enterprise multi-block campus network architecture designed and simulated in **Cisco Packet Tracer**, connecting Academic Blocks (C & D) and Administrative Blocks (A & B) via Cisco ISR 4331 routers and single-area OSPF.
 
 ## Video Walkthrough
-- **Full Technical Walkthrough (YouTube):** [Watch Demo](https://youtu.be/o2XlhHNMo...)
+- **Full Technical Walkthrough (YouTube):** https://youtu.be/o2XlhHNMows?si=OfZrQ3HPxyQZ7w7Q
 
 ## Network Topology
 ![Campus Network Topology](topology.png)
