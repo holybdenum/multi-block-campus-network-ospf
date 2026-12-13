@@ -6,7 +6,7 @@ An enterprise multi-block campus network architecture designed and simulated in 
 - **Full Technical Walkthrough (YouTube):** https://youtu.be/o2XlhHNMows?si=OfZrQ3HPxyQZ7w7Q
 
 ## Network Topology
-![Campus Network Topology](topology.png)
+![Campus Network Topology](network.png)
 
 ## Architecture Highlights
 - **Core Routing:** 4x Cisco ISR 4331 routers using Layer 3 `NIM-ES2-4` switch modules and dedicated transit VLANs (`97–99`).
